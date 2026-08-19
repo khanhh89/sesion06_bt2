@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+<meta http-equiv="x-ua-compatible" content="IE=edge"/>
+<title>Test results - Kiểm thử Đăng ký và Thực thi Spring AI Bank Tool Function Bean</title>
+<link href="../css/base-style.css" rel="stylesheet" type="text/css"/>
+<link href="../css/style.css" rel="stylesheet" type="text/css"/>
+<script src="../js/report.js" type="text/javascript"></script>
+</head>
+<body>
+<div id="content">
+<h1>Kiểm thử Đăng ký và Thực thi Spring AI Bank Tool Function Bean</h1>
+<div class="breadcrumbs">
+<a href="../index.html">all</a> &gt; 
+<a href="../packages/com.rikkei.rikkeipay.config.html">com.rikkei.rikkeipay.config</a> &gt; BankToolConfigTest</div>
+<div id="summary">
+<table>
+<tr>
+<td>
+<div class="summaryGroup">
+<table>
+<tr>
+<td>
+<div class="infoBox" id="tests">
+<div class="counter">4</div>
+<p>tests</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="failures">
+<div class="counter">0</div>
+<p>failures</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="ignored">
+<div class="counter">0</div>
+<p>ignored</p>
+</div>
+</td>
+<td>
+<div class="infoBox" id="duration">
+<div class="counter">1.080s</div>
+<p>duration</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+</td>
+<td>
+<div class="infoBox success" id="successRate">
+<div class="percent">100%</div>
+<p>successful</p>
+</div>
+</td>
+</tr>
+</table>
+</div>
+<div id="tabs">
+<ul class="tabLinks">
+<li>
+<a href="#tab0">Tests</a>
+</li>
+<li>
+<a href="#tab1">Standard output</a>
+</li>
+</ul>
+<div id="tab0" class="tab">
+<h2>Tests</h2>
+<table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Method name</th>
+<th>Duration</th>
+<th>Result</th>
+</tr>
+</thead>
+<tr>
+<td class="success">Should register 'bankTransferTool' Bean in Spring Application Context</td>
+<td class="success">testBeanRegistration()</td>
+<td class="success">0.003s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should fail transfer when account balance is insufficient</td>
+<td class="success">testExecuteTransferInsufficientBalance()</td>
+<td class="success">1.065s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should fail transfer when input data violates validation constraints</td>
+<td class="success">testExecuteTransferInvalidValidation()</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+<tr>
+<td class="success">Should execute transfer successfully when balance is sufficient</td>
+<td class="success">testExecuteTransferSuccess()</td>
+<td class="success">0.006s</td>
+<td class="success">passed</td>
+</tr>
+</table>
+</div>
+<div id="tab1" class="tab">
+<h2>Standard output</h2>
+<span class="code">
+<pre>20:17:45.285 [Test worker] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [com.rikkei.rikkeipay.config.BankToolConfigTest]: BankToolConfigTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+20:17:45.432 [Test worker] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration com.rikkei.rikkeipay.RikkeiPayBt2Application for test class com.rikkei.rikkeipay.config.BankToolConfigTest
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.3.4)
+
+2026-08-19T20:17:45.972+07:00  WARN 27508 --- [    Test worker] ory$DuplicateJsonObjectContextCustomizer : 
+
+Found multiple occurrences of org.json.JSONObject on the class path:
+
+	jar:file:/C:/Users/khanh/.gradle/caches/modules-2/files-2.1/com.vaadin.external.google/android-json/0.0.20131108.vaadin1/fa26d351fe62a6a17f5cda1287c1c6110dec413f/android-json-0.0.20131108.vaadin1.jar!/org/json/JSONObject.class
+	jar:file:/C:/Users/khanh/.gradle/caches/modules-2/files-2.1/org.json/json/20240303/ebb88e8fb5122b7506d5cf1d69f1ccdb790d22a/json-20240303.jar!/org/json/JSONObject.class
+
+You may wish to exclude one of them to ensure predictable runtime behavior
+
+2026-08-19T20:17:45.995+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfigTest  : Starting BankToolConfigTest using Java 17.0.12 with PID 27508 (started by khanh in D:\Java\AI_Integation\Sesion06\bt2)
+2026-08-19T20:17:45.998+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfigTest  : No active profile set, falling back to 1 default profile: &quot;default&quot;
+2026-08-19T20:17:47.531+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Registration] ?ã kh?i t?o và ??ng ký Bean 'bankTransferTool' vào Spring ApplicationContext!
+2026-08-19T20:17:48.910+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfigTest  : Started BankToolConfigTest in 3.256 seconds (process running for 4.784)
+2026-08-19T20:17:48.914+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ==========================================================================
+2026-08-19T20:17:48.914+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    :    RIKKEIPAY ASSISTANT - BÀI 2: ??NG KÝ &amp; CH?Y TH? SPRING AI FUNCTION TOOL 
+2026-08-19T20:17:48.914+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ==========================================================================
+2026-08-19T20:17:48.914+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? Ki?m tra Spring Application Context có ch?a Bean 'bankTransferTool': true
+2026-08-19T20:17:48.917+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? Bean Name: 'bankTransferTool'
+2026-08-19T20:17:48.918+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? Bean Type: com.rikkei.rikkeipay.config.BankToolConfig$$Lambda$863/0x0000020a01466a40
+2026-08-19T20:17:48.918+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : 
+--------------------------------------------------------------------------
+2026-08-19T20:17:48.918+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    :           TH?C THI TH? NGHI?M G?I SPRING AI TOOL (FUNCTION BEAN)          
+2026-08-19T20:17:48.918+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : --------------------------------------------------------------------------
+
+2026-08-19T20:17:48.918+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? [K?CH B?N 1] Th?c thi Tool v?i tài kho?n ?? S? D? (ACC-1001 có 10tr, chuy?n 2.5tr)...
+2026-08-19T20:17:48.920+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Callback] Tool 'bankTransferTool' ???c kích ho?t v?i request: TransferRequest[senderAccountId=ACC-1001, receiverAccountNumber=098765432109, bankCode=VCB, amount=2500000.00, description=Thanh toán hóa ??n thi?t b? Rikkei]
+2026-08-19T20:17:48.926+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: B?t ??u x? lý yêu c?u chuy?n kho?n cho senderAccountId='ACC-1001'
+2026-08-19T20:17:49.025+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? S? d? hi?n t?i c?a tài kho?n [ACC-1001]: 10000000.00 VND | S? ti?n yêu c?u chuy?n: 2500000.00 VND
+2026-08-19T20:17:49.027+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: Tr? ti?n thành công! S? d? m?i c?a [ACC-1001]: %,.2f VND. Mã giao d?ch: 7500000.00
+2026-08-19T20:17:49.029+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? K?t qu? K?ch b?n 1: Status = SUCCESS, TransactionId = TXN-95D0939B, Message = Chuy?n kho?n thành công 2,500,000.00 VND t? tài kho?n [ACC-1001] t?i STK [098765432109] ngân hàng [VCB]. N?i dung: 'Thanh toán hóa ??n thi?t b? Rikkei'. S? d? còn l?i: 7,500,000.00 VND
+
+2026-08-19T20:17:49.031+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? [K?CH B?N 2] Th?c thi Tool v?i tài kho?n THI?U S? D? (ACC-1002 có 50k, chuy?n 500k)...
+2026-08-19T20:17:49.031+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Callback] Tool 'bankTransferTool' ???c kích ho?t v?i request: TransferRequest[senderAccountId=ACC-1002, receiverAccountNumber=190123456789, bankCode=MB, amount=500000.00, description=Chuy?n ti?n mua quà sinh nh?t]
+2026-08-19T20:17:49.031+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: B?t ??u x? lý yêu c?u chuy?n kho?n cho senderAccountId='ACC-1002'
+2026-08-19T20:17:49.032+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? S? d? hi?n t?i c?a tài kho?n [ACC-1002]: 50000.00 VND | S? ti?n yêu c?u chuy?n: 500000.00 VND
+2026-08-19T20:17:49.032+07:00 ERROR 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: S? d? tài kho?n [ACC-1002] không ?? ?? th?c hi?n giao d?ch! S? d? hi?n t?i: 50,000.00 VND, C?n: 500,000.00 VND
+2026-08-19T20:17:49.033+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? K?t qu? K?ch b?n 2: Status = FAILED, TransactionId = 13a068c9-469a-4b67-b74c-680ca4ecd205, Message = S? d? tài kho?n [ACC-1002] không ?? ?? th?c hi?n giao d?ch! S? d? hi?n t?i: 50,000.00 VND, C?n: 500,000.00 VND
+
+2026-08-19T20:17:49.033+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? [K?CH B?N 3] Th?c thi Tool v?i d? li?u L?I VALIDATION (BankCode = INVALID_BANK)...
+2026-08-19T20:17:49.034+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Callback] Tool 'bankTransferTool' ???c kích ho?t v?i request: TransferRequest[senderAccountId=ACC-1001, receiverAccountNumber=012345, bankCode=INVALID_BANK, amount=50000.00, description=Chuy?n ti?n qua ngân hàng không h? tr?]
+2026-08-19T20:17:49.034+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: B?t ??u x? lý yêu c?u chuy?n kho?n cho senderAccountId='ACC-1001'
+2026-08-19T20:17:49.041+07:00  WARN 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ?? CoreBankingService: D? li?u giao d?ch vi ph?m Validation: L?i d? li?u ??u vào: [bankCode: Mã ngân hàng nh?n không h?p l?. Danh sách h? tr?: VCB, TCB, MB, ACB, BIDV, CTG, VPB, TPB, STB, VIB]; 
+2026-08-19T20:17:49.042+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ? K?t qu? K?ch b?n 3: Status = FAILED, Message = L?i d? li?u ??u vào: [bankCode: Mã ngân hàng nh?n không h?p l?. Danh sách h? tr?: VCB, TCB, MB, ACB, BIDV, CTG, VPB, TPB, STB, VIB]; 
+
+2026-08-19T20:17:49.043+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ==========================================================================
+2026-08-19T20:17:49.043+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    :     HOÀN THÀNH KI?M TH? ??NG KÝ VÀ V?N HÀNH SPRING AI BANK TRANSFER TOOL   
+2026-08-19T20:17:49.043+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.RikkeiPayBt2Application    : ==========================================================================
+2026-08-19T20:17:50.105+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Callback] Tool 'bankTransferTool' ???c kích ho?t v?i request: TransferRequest[senderAccountId=ACC-1002, receiverAccountNumber=0123456789, bankCode=TCB, amount=500000.00, description=Chuy?n kho?n v??t s? d?]
+2026-08-19T20:17:50.106+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: B?t ??u x? lý yêu c?u chuy?n kho?n cho senderAccountId='ACC-1002'
+2026-08-19T20:17:50.106+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? S? d? hi?n t?i c?a tài kho?n [ACC-1002]: 50000.00 VND | S? ti?n yêu c?u chuy?n: 500000.00 VND
+2026-08-19T20:17:50.106+07:00 ERROR 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: S? d? tài kho?n [ACC-1002] không ?? ?? th?c hi?n giao d?ch! S? d? hi?n t?i: 50,000.00 VND, C?n: 500,000.00 VND
+2026-08-19T20:17:50.142+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Callback] Tool 'bankTransferTool' ???c kích ho?t v?i request: TransferRequest[senderAccountId=ACC-1001, receiverAccountNumber=123, bankCode=INVALID_BANK, amount=5000.00, description=Chuy?n kho?n sai d? li?u]
+2026-08-19T20:17:50.143+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: B?t ??u x? lý yêu c?u chuy?n kho?n cho senderAccountId='ACC-1001'
+2026-08-19T20:17:50.143+07:00  WARN 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ?? CoreBankingService: D? li?u giao d?ch vi ph?m Validation: L?i d? li?u ??u vào: [bankCode: Mã ngân hàng nh?n không h?p l?. Danh sách h? tr?: VCB, TCB, MB, ACB, BIDV, CTG, VPB, TPB, STB, VIB]; [amount: S? ti?n chuy?n kho?n ph?i l?n h?n 10,000 VND]; [receiverAccountNumber: S? tài kho?n ng??i nh?n ph?i ch?a t? 6 ??n 20 ch? s?]; 
+2026-08-19T20:17:50.149+07:00  INFO 27508 --- [    Test worker] c.r.rikkeipay.config.BankToolConfig      : ? [Spring AI Tool Callback] Tool 'bankTransferTool' ???c kích ho?t v?i request: TransferRequest[senderAccountId=ACC-1001, receiverAccountNumber=0123456789, bankCode=VCB, amount=1000000.00, description=Chuy?n kho?n thanh toán]
+2026-08-19T20:17:50.150+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: B?t ??u x? lý yêu c?u chuy?n kho?n cho senderAccountId='ACC-1001'
+2026-08-19T20:17:50.150+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? S? d? hi?n t?i c?a tài kho?n [ACC-1001]: 7500000.00 VND | S? ti?n yêu c?u chuy?n: 1000000.00 VND
+2026-08-19T20:17:50.150+07:00  INFO 27508 --- [    Test worker] c.r.r.service.CoreBankingService         : ? CoreBankingService: Tr? ti?n thành công! S? d? m?i c?a [ACC-1001]: %,.2f VND. Mã giao d?ch: 6500000.00
+</pre>
+</span>
+</div>
+</div>
+<div id="footer">
+<p>
+<div>
+<label class="hidden" id="label-for-line-wrapping-toggle" for="line-wrapping-toggle">Wrap lines
+<input id="line-wrapping-toggle" type="checkbox" autocomplete="off"/>
+</label>
+</div>Generated by 
+<a href="http://www.gradle.org">Gradle 8.7</a> at Aug 19, 2026, 8:17:50 PM</p>
+</div>
+</div>
+</body>
+</html>
